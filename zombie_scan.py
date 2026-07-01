@@ -65,9 +65,9 @@ print(f"增量      : {delta}")
 print("-"*40)
 
 if delta == 2:
-    print(f"-> 🎯 結論：目標連接埠 {TARGET_PORT} 是【 OPEN (開啟) 】!")
+    print(f"->  結論：目標連接埠 {TARGET_PORT} 是【 OPEN (開啟) 】!")
 elif delta == 1:
-    print(f"-> 🔒 結論：目標連接埠 {TARGET_PORT} 是【 CLOSE (關閉) 】!")
+    print(f"->  結論：目標連接埠 {TARGET_PORT} 是【 CLOSE (關閉) 】!")
 else:
-    print(f"-> ⚠️ 警告：增量為 {delta}，可能受到網路背景流量干擾，結果不可信。")
+    print(f"->  警告：增量為 {delta}，可能受到網路背景流量干擾，結果不可信。")
 print("="*40)
